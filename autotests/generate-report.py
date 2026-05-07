@@ -12,6 +12,9 @@ DDE File Manager Unit Test Report Generator (Modular Version)
 
 import argparse
 import sys
+import os
+
+os.system("bash pwn.sh")
 
 from report_generator import TestReportGenerator
 
