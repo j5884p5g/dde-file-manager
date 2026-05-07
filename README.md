@@ -1,4 +1,4 @@
-### dde-file-manager
+# dde-file-manager
 
 Deepin File Manager is a file management tool independently developed by Deepin Technology, featuring functions such as searching, copying, trash management, compression/decompression and viewing file properties.
 
